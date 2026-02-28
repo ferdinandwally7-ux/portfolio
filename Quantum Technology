@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Portfolio Quantum</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;600&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    background:#050816;
+    color:#e2e8f0;
+    font-family:'Inter',sans-serif;
+    overflow-x:hidden;
+}
+
+/* Animated Quantum Background */
+body::before{
+    content:"";
+    position:fixed;
+    top:0;
+    left:0;
+    width:100%;
+    height:100%;
+    background:
+        radial-gradient(circle at 20% 30%, rgba(0,255,255,0.15), transparent 40%),
+        radial-gradient(circle at 80% 70%, rgba(140,0,255,0.15), transparent 40%);
+    animation: moveBg 10s infinite alternate ease-in-out;
+    z-index:-2;
+}
+
+@keyframes moveBg{
+    from{transform:translateY(0px);}
+    to{transform:translateY(-40px);}
+}
+
+/* Grid overlay */
+body::after{
+    content:"";
+    position:fixed;
+    width:100%;
+    height:100%;
+    background-image:
+        linear-gradient(rgba(255,255,255,0.03) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(255,255,255,0.03) 1px, transparent 1px);
+    background-size:40px 40px;
+    z-index:-1;
+}
+
+/* Header */
+header{
+    text-align:center;
+    padding:100px 20px;
+}
+
+header h1{
+    font-family:'Orbitron',sans-serif;
+    font-size:3rem;
+    background:linear-gradient(90deg,#00f5ff,#a855f7);
+    -webkit-background-clip:text;
+    -webkit-text-fill-color:transparent;
+}
+
+header p{
+    margin-top:15px;
+    font-size:1.2rem;
+    color:#94a3b8;
+}
+
+.btn{
+    display:inline-block;
+    margin-top:30px;
+    padding:12px 25px;
+    border-radius:30px;
+    background:linear-gradient(90deg,#00f5ff,#a855f7);
+    color:#050816;
+    font-weight:bold;
+    text-decoration:none;
+    transition:0.3s;
+}
+
+.btn:hover{
+    transform:scale(1.05);
+    box-shadow:0 0 20px #00f5ff;
+}
+
+/* Sections */
+section{
+    padding:80px 20px;
+    max-width:1000px;
+    margin:auto;
+}
+
+h2{
+    font-family:'Orbitron',sans-serif;
+    font-size:2rem;
+    margin-bottom:40px;
+    color:#00f5ff;
+}
+
+.card{
+    background:rgba(15,23,42,0.8);
+    border:1px solid rgba(0,255,255,0.2);
+    padding:30px;
+    border-radius:15px;
+    margin-bottom:25px;
+    backdrop-filter:blur(10px);
+    transition:0.3s;
+}
+
+.card:hover{
+    border-color:#a855f7;
+    box-shadow:0 0 20px rgba(168,85,247,0.6);
+    transform:translateY(-5px);
+}
+
+.skills{
+    display:flex;
+    flex-wrap:wrap;
+    gap:15px;
+}
+
+.skill{
+    padding:10px 20px;
+    border-radius:20px;
+    border:1px solid #00f5ff;
+    color:#00f5ff;
+    font-size:0.9rem;
+}
+
+/* Footer */
+footer{
+    text-align:center;
+    padding:40px;
+    color:#64748b;
+}
+
+@media(max-width:768px){
+    header h1{
+        font-size:2.2rem;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>Ton Nom</h1>
+    <p>Étudiant en Master Technologies Quantiques</p>
+    <a href="#contact" class="btn">Me Contacter</a>
+</header>
+
+<section>
+    <h2>À Propos</h2>
+    <div class="card">
+        Passionné par la physique quantique, l’instrumentation et la programmation scientifique.
+        Mon objectif est de contribuer aux innovations en technologies quantiques 
+        en tant qu’ingénieur ou futur doctorant.
+    </div>
+</section>
+
+<section>
+    <h2>Formation</h2>
+    <div class="card">
+        <strong>Master Technologies Quantiques</strong><br>
+        Université Sorbonne Paris Nord<br><br>
+        Physique quantique avancée, électronique analogique et numérique,
+        instrumentation expérimentale, Python, C, traitement du signal.
+    </div>
+</section>
+
+<section>
+    <h2>Compétences</h2>
+    <div class="skills">
+        <div class="skill">Physique Quantique</div>
+        <div class="skill">Instrumentation</div>
+        <div class="skill">Python</div>
+        <div class="skill">C</div>
+        <div class="skill">Électronique</div>
+        <div class="skill">Analyse de données</div>
+    </div>
+</section>
+
+<section>
+    <h2>Projets</h2>
+    <div class="card">
+        <strong>Projet Instrumentation Quantique</strong><br>
+        Développement d’un système de mesure avec acquisition et analyse de données.
+    </div>
+
+    <div class="card">
+        <strong>Simulation Numérique</strong><br>
+        Modélisation d’un système quantique et étude de son évolution temporelle.
+    </div>
+</section>
+
+<section id="contact">
+    <h2>Contact</h2>
+    <div class="card">
+        Email : ton.email@email.com<br>
+        LinkedIn : linkedin.com/in/tonprofil<br>
+        GitHub : github.com/tonprofil
+    </div>
+</section>
+
+<footer>
+    © 2026 - Ton Nom | Quantum Portfolio ⚛️
+</footer>
+
+</body>
+</html>
